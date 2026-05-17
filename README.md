@@ -1,4 +1,3 @@
-Here’s a professional GitHub README for your Smart AI Pendant project based on the uploaded PDF. 
 
 # Smart AI Pendant
 
